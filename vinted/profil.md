@@ -6,7 +6,7 @@
 - **Ventes déjà faites** : environ 1 200 € depuis début octobre 2026
 - **Styles visés** : vintage, streetwear luxe
 - **Avertissements Vinted** : aucun
-- **Suivi des achats/ventes** : oui, voir `suivi.md`
+- **Suivi des achats/ventes** : tenu par Éloïse dans Notion (pas de suivi ici)
 
 ## Répartition conseillée du budget (1 000 €)
 
