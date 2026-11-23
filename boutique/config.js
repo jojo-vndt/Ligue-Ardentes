@@ -5,6 +5,8 @@
    stripeLink : colle ici le "Payment Link" Stripe du produit
    (ex : "https://buy.stripe.com/abc123"). Tant qu'il est vide,
    le bouton affiche un message « bientôt disponible ».
+   images : la 1re photo est la photo principale, les suivantes
+   apparaissent en miniatures cliquables sous la photo.
    ========================================================= */
 
 const BOUTIQUE = {
@@ -26,8 +28,7 @@ const BOUTIQUE = {
       ],
       prix: 14.90,
       prixBarre: 24.90,
-      image: "img/brosse-main.jpg",
-      image2: "img/brosses-duo.jpg",
+      images: ["img/brosse-chien-2.jpg", "img/brosse-chien.jpg", "img/brosse-poils.jpg", "img/brosse-vidage.jpg", "img/brosse-bouton.jpg", "img/brosses-duo.jpg"],
       badge: "Best-seller",
       stripeLink: ""
     },
@@ -43,7 +44,7 @@ const BOUTIQUE = {
       ],
       prix: 9.90,
       prixBarre: 16.90,
-      image: "img/gant.jpg",
+      images: ["img/gant-chien.jpg", "img/gant-poils.jpg", "img/gant.jpg"],
       badge: "",
       stripeLink: ""
     },
@@ -53,13 +54,14 @@ const BOUTIQUE = {
       accroche: "Il mange plus lentement, il se calme, il s'occupe.",
       points: [
         "Ralentit les repas des chiens trop gloutons",
+        "Ventouses au dos : il reste collé au sol ou au carrelage",
         "Le léchage apaise : idéal pour le bain, l'orage, la solitude",
         "Silicone alimentaire, sans BPA",
         "Passe au lave-vaisselle"
       ],
       prix: 12.90,
       prixBarre: 19.90,
-      image: "img/tapis-lechage.jpg",
+      images: ["img/tapis-chien.jpg", "img/tapis-lechage.jpg", "img/tapis-ventouses.jpg", "img/tapis-texture.jpg"],
       badge: "Coup de cœur",
       stripeLink: ""
     },
@@ -69,13 +71,13 @@ const BOUTIQUE = {
       accroche: "Canapé, voiture, vêtements : tous les poils disparaissent.",
       points: [
         "Réutilisable à l'infini, sans recharge adhésive",
-        "Réservoir qui se vide en un geste",
+        "Réservoir qui s'ouvre pour vider les poils en un geste",
         "Efficace sur tissus, plaids et sièges auto",
         "Zéro déchet, aucune pile"
       ],
       prix: 16.90,
       prixBarre: 27.90,
-      image: "img/rouleau.jpg",
+      images: ["img/rouleau-chien.jpg", "img/rouleau-reservoir.jpg", "img/rouleau-calin.jpg", "img/rouleau-2.jpg"],
       badge: "",
       stripeLink: ""
     }

@@ -87,8 +87,12 @@ a { color: inherit; }
 .carte:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(43,36,32,.12); }
 .carte-img { position: relative; aspect-ratio: 1; }
 .carte-img img { width: 100%; height: 100%; object-fit: cover; }
-.img-survol { position: absolute; inset: 0; opacity: 0; transition: opacity .3s; }
-.carte:hover .img-survol { opacity: 1; }
+.miniatures { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; padding: 8px 8px 0; }
+.mini { padding: 0; border: 2px solid transparent; border-radius: 8px; overflow: hidden; cursor: pointer; background: none; aspect-ratio: 1; opacity: .65; transition: opacity .15s, border-color .15s; }
+.mini img { width: 100%; height: 100%; object-fit: cover; }
+.mini:hover, .mini.active { opacity: 1; }
+.mini.active { border-color: var(--orange); }
+.mini:focus-visible, .btn:focus-visible { outline: 3px solid var(--texte); outline-offset: 2px; }
 .badge, .remise { position: absolute; top: 12px; z-index: 2; font-size: .8rem; font-weight: 700; padding: .25rem .7rem; border-radius: 999px; }
 .badge { left: 12px; background: var(--texte); color: #fff; }
 .remise { right: 12px; background: var(--orange); color: #fff; }

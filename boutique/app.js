@@ -21,9 +21,11 @@
       <div class="carte-img">
         ${p.badge ? `<span class="badge">${p.badge}</span>` : ""}
         ${remise ? `<span class="remise">-${remise} %</span>` : ""}
-        <img src="${p.image}" alt="${p.nom}" loading="lazy" width="900" height="900">
-        ${p.image2 ? `<img class="img-survol" src="${p.image2}" alt="" loading="lazy" width="900" height="900">` : ""}
+        <img class="img-principale" src="${p.images[0]}" alt="${p.nom}" loading="lazy" width="900" height="900">
       </div>
+      ${p.images.length > 1 ? `<div class="miniatures">${p.images.map((src, i) =>
+        `<button type="button" class="mini${i === 0 ? " active" : ""}" data-src="${src}" aria-label="Photo ${i + 1} : ${p.nom}"><img src="${src}" alt="" loading="lazy" width="900" height="900"></button>`
+      ).join("")}</div>` : ""}
       <div class="carte-corps">
         <h3>${p.nom}</h3>
         <p class="accroche">${p.accroche}</p>
@@ -31,7 +33,12 @@
         <p class="prix-ligne"><span class="prix">${euro(p.prix)}</span>${p.prixBarre ? ` <s>${euro(p.prixBarre)}</s>` : ""}</p>
         <button class="btn btn-plein">Ajouter et payer</button>
       </div>`;
-    carte.querySelector("button").addEventListener("click", () => acheter(p.stripeLink));
+    carte.querySelector(".btn").addEventListener("click", () => acheter(p.stripeLink));
+    const principale = carte.querySelector(".img-principale");
+    carte.querySelectorAll(".mini").forEach((m) => m.addEventListener("click", () => {
+      principale.src = m.dataset.src;
+      carte.querySelectorAll(".mini").forEach((x) => x.classList.toggle("active", x === m));
+    }));
     grille.appendChild(carte);
   });
 
