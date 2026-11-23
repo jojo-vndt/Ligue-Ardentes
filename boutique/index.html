@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pattoune : accessoires malins pour chiens</title>
+  <meta name="description" content="Brosse autonettoyante, gant de toilettage, tapis de léchage et rouleau ramasse-poils. Livraison rapide en Belgique et en France.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bandeau" id="bandeau">🚚 Livraison offerte dès 35 € · Expédié sous 24 h</div>
+
+  <header class="entete">
+    <a href="#" class="logo"><img src="img/logo.svg" alt="" width="40" height="40"><span>Pattoune</span></a>
+    <nav>
+      <a href="#produits">Produits</a>
+      <a href="#pack">Le Pack</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="#produits" class="btn btn-petit">Acheter</a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-texte">
+        <p class="sur-titre">Pour les chiens (et leurs humains) 🐾</p>
+        <h1>Moins de poils.<br>Plus de câlins.</h1>
+        <p class="hero-desc">4 accessoires malins pour brosser, apaiser et garder la maison propre, sans prise de tête.</p>
+        <div class="hero-actions">
+          <a href="#produits" class="btn">Découvrir les produits</a>
+          <a href="#pack" class="btn btn-contour">Voir le pack -30 %</a>
+        </div>
+        <ul class="hero-garanties">
+          <li>✓ Satisfait ou remboursé 30 jours</li>
+          <li>✓ Paiement 100 % sécurisé</li>
+        </ul>
+      </div>
+      <div class="hero-visuel">
+        <img src="img/brosses-duo.jpg" alt="Brosses autonettoyantes rose et bleue" width="900" height="900">
+      </div>
+    </section>
+
+    <!-- AVANTAGES -->
+    <section class="avantages">
+      <div><span>🚚</span><strong>Expédition en 24 h</strong><p>Stock en Belgique</p></div>
+      <div><span>🔒</span><strong>Paiement sécurisé</strong><p>Carte, Bancontact, Apple Pay</p></div>
+      <div><span>↩️</span><strong>30 jours pour changer d'avis</strong><p>Retour simple</p></div>
+      <div><span>💬</span><strong>Service client humain</strong><p>Réponse sous 24 h</p></div>
+    </section>
+
+    <!-- PRODUITS -->
+    <section id="produits" class="section">
+      <h2>Nos indispensables</h2>
+      <p class="section-intro">Testés à la maison, choisis pour être simples, solides et vraiment utiles.</p>
+      <div class="grille-produits" id="grille-produits"></div>
+    </section>
+
+    <!-- PACK -->
+    <section id="pack" class="pack">
+      <div class="pack-visuel">
+        <img src="img/brosse-main.jpg" alt="Brosse" width="900" height="900">
+        <img src="img/gant.jpg" alt="Gant" width="900" height="900">
+        <img src="img/tapis-lechage.jpg" alt="Tapis de léchage" width="900" height="900">
+        <img src="img/rouleau.jpg" alt="Rouleau ramasse-poils" width="900" height="900">
+      </div>
+      <div class="pack-texte">
+        <p class="sur-titre">L'offre la plus choisie</p>
+        <h2 id="pack-nom"></h2>
+        <p id="pack-desc"></p>
+        <ul class="liste-check">
+          <li>Brosse autonettoyante</li>
+          <li>Gant de toilettage</li>
+          <li>Tapis de léchage anti-stress</li>
+          <li>Rouleau ramasse-poils</li>
+        </ul>
+        <p class="prix-ligne"><span class="prix" id="pack-prix"></span> <s id="pack-barre"></s> <span class="eco" id="pack-eco"></span></p>
+        <button class="btn btn-large" id="pack-btn">Je prends le pack</button>
+        <p class="petit">🚚 Livraison offerte avec le pack</p>
+      </div>
+    </section>
+
+    <!-- COMMENT -->
+    <section class="section etapes">
+      <h2>Une routine de 5 minutes</h2>
+      <div class="grille-etapes">
+        <div><b>1</b><h3>Brossez</h3><p>La brosse retire le sous-poil, puis un clic suffit pour la vider.</p></div>
+        <div><b>2</b><h3>Finissez au gant</h3><p>Un massage qui ramasse les derniers poils morts.</p></div>
+        <div><b>3</b><h3>Récompensez</h3><p>Un peu de pâtée sur le tapis : il se calme et s'occupe.</p></div>
+        <div><b>4</b><h3>Nettoyez</h3><p>Un passage de rouleau sur le canapé, et c'est réglé.</p></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq">
+      <h2>Questions fréquentes</h2>
+      <details><summary>Quels sont les délais de livraison ?</summary><p>Les commandes sont expédiées sous 24 h ouvrées depuis la Belgique. Comptez 48 à 72 h en Belgique et en France.</p></details>
+      <details><summary>Combien coûte la livraison ?</summary><p>Elle est offerte dès 35 € d'achat et avec le Pack Complet. En dessous, le tarif s'affiche au moment du paiement.</p></details>
+      <details><summary>Les produits conviennent-ils aux chats ?</summary><p>Oui ! La brosse, le gant, le tapis et le rouleau fonctionnent aussi très bien avec les chats.</p></details>
+      <details><summary>Comment retourner un produit ?</summary><p>Vous avez 30 jours pour changer d'avis. Écrivez-nous à <a class="lien-email" href="#"></a> et on s'occupe du reste.</p></details>
+      <details><summary>Le paiement est-il sécurisé ?</summary><p>Oui. Le paiement est géré par Stripe, utilisé par des millions de boutiques. Nous ne voyons jamais vos données bancaires.</p></details>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final">
+      <h2>Votre chien mérite le meilleur. Votre canapé aussi. 🐶</h2>
+      <a href="#produits" class="btn btn-blanc">Je commande</a>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div>
+      <a href="#" class="logo logo-pied"><img src="img/logo.svg" alt="" width="32" height="32"><span>Pattoune</span></a>
+      <p>Accessoires malins pour chiens et chats.</p>
+    </div>
+    <div>
+      <strong>Infos</strong>
+      <a href="legal.html#livraison">Livraison & retours</a>
+      <a href="legal.html#cgv">Conditions générales de vente</a>
+      <a href="legal.html#mentions">Mentions légales</a>
+      <a href="legal.html#confidentialite">Confidentialité</a>
+    </div>
+    <div>
+      <strong>Contact</strong>
+      <a class="lien-email" href="#"></a>
+    </div>
+    <p class="copyright">© <span id="annee"></span> Pattoune. Tous droits réservés.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
