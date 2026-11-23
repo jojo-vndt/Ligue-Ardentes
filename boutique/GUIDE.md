@@ -1,5 +1,26 @@
 # Pattoune : mettre ta boutique en ligne
 
+## 0. Où retrouver tout ton travail
+| Quoi | Où |
+|---|---|
+| La conversation avec Claude | claude.ai/code (connecte-toi avec le même compte), puis ouvre la session dans l'historique |
+| L'aperçu de la boutique | https://claude.ai/artifact/JFU4i5MBFbjG2i3SnxdnfZ (privé, même compte) |
+| Le code du site | GitHub : dépôt `jojo-vndt/Ligue-ardentes`, branche `claude/dazzling-pasteur-qv3hzp`, dossier `boutique/` |
+| Tes photos originales | Google Drive, dossier partagé avec Claude (sous-dossiers Brosse, Gants, Tapis, Rouleau Anti-poils) |
+| Ce dossier en .zip | `pattoune-boutique.zip` : dézippe-le, puis ouvre `index.html` pour voir le site sur ton ordi |
+
+**Pour reprendre avec Claude sur ton autre ordi :** ouvre la même conversation sur claude.ai/code. Claude se souviendra de tout.
+
+## Ce qu'il reste à faire, dans l'ordre
+- [ ] Choisir le nom définitif (Pattoune ou autre) et l'email de contact
+- [ ] Ajuster les prix dans `config.js` selon ton prix d'achat (vise au moins 3 fois ton coût)
+- [ ] S'inscrire à la BCE (étape 4)
+- [ ] Créer le compte Stripe et les liens de paiement (étape 2)
+- [ ] Mettre le site en ligne sur Netlify (étape 3)
+- [ ] Compléter `legal.html`
+- [ ] Faire une commande test à 1 €, puis te rembourser
+- [ ] Lancer les vidéos TikTok et Reels avec ton chien
+
 ## 1. Modifier prix, textes et email
 Tout se règle dans **`config.js`** : prix, prix barrés, textes, email et liens de paiement.
 
